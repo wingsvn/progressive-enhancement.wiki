@@ -84,3 +84,6 @@ core html
 				Na afronding van deze tweejarige hbo-opleiding, krijg je een wettelijk erkend hbo-diploma met de graad Associate degree. Met dit Ad-diploma kun je direct aan de slag in het werkveld of doorstromen naar de bacheloropleiding Communication and Multimedia Design (CMD).</p>
 		</details>
 ```
+
+<img width="713" alt="image" src="https://github.com/wingsvn/progressive-enhancement/assets/144009709/c07ecd80-6b4b-4426-b491-f4cc5bfe6e09">
+

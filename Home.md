@@ -87,3 +87,24 @@ core html
 
 <img width="713" alt="image" src="https://github.com/wingsvn/progressive-enhancement/assets/144009709/c07ecd80-6b4b-4426-b491-f4cc5bfe6e09">
 
+
+css
+
+``` css
+details {
+				text-align: left;
+				margin: 1em;
+				border: 0.1em solid black;
+				border-radius: 0.5em;
+				inline-size: max-content;
+				cursor: pointer;
+			}
+
+			summary {
+				padding: 1em;
+			}
+
+			p {
+				margin-left: 1em;
+			}
+```

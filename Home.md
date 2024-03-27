@@ -108,3 +108,22 @@ details {
 				margin-left: 1em;
 			}
 ```
+
+progressive enhancements in css toevoegen
+
+```css
+details[open] {
+				background-color: var(--purple);
+				border: none
+			}
+
+			details:nth-of-type(2)[open] {
+				background-color: var(--green);
+				border: none;
+			}
+
+			details:nth-of-type(3)[open] {
+				background-color: var(--yellow);
+				border: none;
+			}
+```

@@ -1,0 +1,95 @@
+# FAQ component & core functionaliteit
+
+
+# laag 1: ontwerpen & html
+
+Ik heb een schets gemaakt van het component en onderzocht welke HTML elementen hierbij horen. Dit heb ik verwerkt in de breakdown van de schets.
+
+```html
+<details>
+   <summary> question? </summary>
+   <p> answer. </p>
+</details>
+```
+
+<img width="713" alt="image" src="https://github.com/wingsvn/progressive-enhancement/assets/144009709/c07ecd80-6b4b-4426-b491-f4cc5bfe6e09">
+
+# laag 2: basic css styling
+
+Ik heb vervolgens voor de basic layout verzorgd met css.
+
+```css
+details {
+   margin: 1em;
+   cursor: pointer;
+}
+
+summary {
+   padding: 1em;
+   width: fit-content;
+   border: 0.1em solid black;
+   border-radius: 0.5em;
+}
+
+p {
+   margin-left: 1em;
+   padding: 1em;
+}
+```
+
+<img width="476" alt="image" src="https://github.com/wingsvn/progressive-enhancement/assets/144009709/a19263b5-3630-46f1-a668-32f6e617639f">
+
+# laag 3: progressive enhancements
+
+Vervolgens heb ik gekeken naar de extra styling, dus in dit geval verandering van kleur als er op zo een ```<details>``` element wordt geklikt. Mocht op sommige browser ```nth-of-type()``` niet werken, dan hebben ze nog de basic css styling laag 2.
+
+```css
+/* kleur + border change */  
+
+details[open] summary {
+   background-color: var(--purple);
+   border-radius: 0.5em 0.5em 0 0;
+   border: none;
+}
+
+details[open] p {
+   background-color: var(--purple);
+   border-radius: 0 0.5em 0.5em 0.5em;
+   margin: 0;
+}
+
+details:nth-of-type(2)[open] summary {
+   background-color: var(--yellow);
+   border-radius: 0.5em 0.5em 0 0;
+   border: none;
+}
+
+details:nth-of-type(2)[open] p {
+   background-color: var(--yellow);
+   border-radius: 0 0.5em 0.5em 0.5em;
+   margin: 0;
+}
+```
+
+```css
+/* progressive enhancement: andere 'icoontjes' */
+details summary {
+   list-style: none;
+}
+
+details[open] summary::before {
+  content: "x ";
+} 
+
+details:not([open]) summary::before {
+  content: "+ ";
+} 
+```
+
+<img width="614" alt="image" src="https://github.com/wingsvn/progressive-enhancement/assets/144009709/3b4e86e0-1766-479c-886d-a7c697748377">
+
+
+# testen
+
+
+

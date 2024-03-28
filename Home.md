@@ -61,7 +61,6 @@ section {
 
 ```
 
-<img width="718" alt="image" src="https://github.com/wingsvn/progressive-enhancement/assets/144009709/4bd0fd55-1050-4b65-8c79-bfcd252dc66e">
 
 
 # component: faq

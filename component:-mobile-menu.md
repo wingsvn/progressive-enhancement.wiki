@@ -3,9 +3,9 @@ core functionality: het kunnen navigeren van de ene naar de andere pagina binnen
 
 # laag 1: ontwerpen & html
 
-Ik heb in html een werkende website opgezet zonder styling met een link: "menu" die naar het menu gaat.
-
 <img width="946" alt="image" src="https://github.com/wingsvn/progressive-enhancement/assets/144009709/6ec6f557-cd9a-4d7b-8b68-a4e1e77f22bb">
+
+Ik heb in html een werkende website opgezet zonder styling met een link: "menu" die naar het menu gaat.
 
 ```html
 

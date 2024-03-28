@@ -96,7 +96,7 @@ met ```:focus``` zorg ik dat er een duidelijke focus is tijdens het tabben voor 
 
 <img width="399" alt="image" src="https://github.com/wingsvn/progressive-enhancement/assets/144009709/028da0a4-1825-4d55-8f89-53be11616760">
 
-# laag 3: progressive enhancements + evt. javascript
+# laag 3: progressive enhancements 
 
 Met ```:target``` zorg ik voor het in- en uitklappen van het menu en voor een grijze filter waneer de nav "actief" is. Dit is een progressive enhancements omdat niet alle browsers transform ondersteunen. Mocht dit niet werken dan is het menu niet meer in- en uitklapbaar, maar krijg je het menu standaard bovenaan het scherm te zien.
 

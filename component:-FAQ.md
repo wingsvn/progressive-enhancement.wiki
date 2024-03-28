@@ -1,5 +1,5 @@
 # FAQ component & core functionaliteit
-
+basis functie: meer informatie kunnen lezen over een bepaald onderwerp.
 
 # laag 1: ontwerpen & html
 

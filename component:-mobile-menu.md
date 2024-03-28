@@ -92,6 +92,8 @@ nav ul li:focus, nav ul li a:focus {
 }
 ```
 
+met ```:focus``` zorg ik dat er een duidelijke focus is tijdens het tabben voor keyboard gebruikers.
+
 <img width="399" alt="image" src="https://github.com/wingsvn/progressive-enhancement/assets/144009709/028da0a4-1825-4d55-8f89-53be11616760">
 
 # laag 3: progressive enhancements + evt. javascript

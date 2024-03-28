@@ -1,5 +1,5 @@
 # carrousel component & core functionality
-basis functie: het weergeven van items/foto's of andere content.
+core functionality: het weergeven van items/foto's of andere content.
 
 # laag 1: ontwerpen & html
 

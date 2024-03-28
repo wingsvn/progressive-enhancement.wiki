@@ -94,5 +94,13 @@ details:not([open]) summary::before {
 
 # testen
 
+Ik heb de website getest op verschillende browsers.
+
+<img width="660" alt="image" src="https://github.com/wingsvn/progressive-enhancement/assets/144009709/cff70360-01ee-4520-8f3c-dda418dc3bdd">
+
+
+Op Chrome werkt de website naar behoren. Op Safari ziet-ie er net iets anders uit.
+
+<img width="757" alt="image" src="https://github.com/wingsvn/progressive-enhancement/assets/144009709/38cdf0be-5426-4496-887e-63eff55bd524">
 
 

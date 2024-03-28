@@ -1,4 +1,5 @@
 # mobile menu component & core functionality
+basis functie: het kunnen navigeren van de ene naar de andere pagina binnen een website.
 
 # laag 1: ontwerpen & html
 

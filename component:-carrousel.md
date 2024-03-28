@@ -49,6 +49,9 @@ article {
 }
 ```
 
+<img width="577" alt="image" src="https://github.com/wingsvn/progressive-enhancement/assets/144009709/39fadc4f-0ec8-4b93-bc62-8f30d391f53c">
+
+
 # laag 3: progressive enhancements
 
 ```css

@@ -93,3 +93,12 @@ nextButton.addEventListener('click', () => {
 
 
 # testen
+
+Ik heb de website getest op verschillende browsers.
+
+Op Chrome werkt hij op alle 3 de lagen goed.
+<img width="895" alt="image" src="https://github.com/wingsvn/progressive-enhancement/assets/144009709/0da1e648-6236-4b76-b8ae-3feddfe54ef9">
+
+Op Safari komt laag 2 wel door, maar laag 3 met de extra enhancements niet. De knoppen zie je dus niet terug in de carrousel.
+<img width="938" alt="image" src="https://github.com/wingsvn/progressive-enhancement/assets/144009709/f0746da5-226c-49cf-a6fe-02f8caf9654e">
+

@@ -1,0 +1,88 @@
+# carrousel component & core functionality
+
+# laag 1: ontwerpen & html
+
+![carrousel](https://github.com/wingsvn/progressive-enhancement/assets/144009709/4f466a69-7768-4fc3-93a1-11bb0ea88e7f)
+
+``` html
+
+<section>
+   <article>
+      <blockquote>“Websites leren bouwen, én praktijkervaring opdoen?”</blockquote>
+   </article>
+
+   <article>
+      <blockquote>“FDND is de enige HBO-opleiding voor Frontend Development in Nederland, in twee jaar stomen wij jou klaar voor het werkveld”</blockquote>
+   </article>
+
+   <article>
+      <blockquote>“Je werkt bij ons aan échte projecten voor échte opdrachtgevers”</blockquote>
+   </article>
+</section>
+
+<div class="carrousel-buttons">
+   <button class="carrousel-button" id="prevButton">Vorige</button>
+   <button class="carrousel-button" id="nextButton">Volgende</button>
+</div>
+```
+
+# laag 2: basic css styling
+
+Ik heb een scroll-functie toegevoegd zodat er door de slides heen gescrolled kan worden door de gebruikers.
+
+``` css
+section {
+   display: flex;
+   overflow-x: scroll;
+}
+
+article {
+   display: flex;
+   align-items: center;
+   font-size: 2em;
+   font-weight: bold;
+   background-color: var(--purple);
+   height: 10em;
+   text-align: center;
+   width: 30em;
+   flex: 30em 0 0; /* shorthand for flex-grow, flex-shrink and flex-basis */
+}
+```
+
+# laag 3: progressive enhancements
+
+```css
+@supports (scroll-snap-type: x mandatory) {
+   section {
+      scroll-snap-type: x mandatory;
+   }
+}
+```
+
+Als enhancement heb ik hier de ```scroll-snap-type``` toegevoegd voor een "betere" scroll-functie.
+Als 3e laag heb ik ook de buttons toegevoegd mbo van javascript als extra optie om door de carrousel heen te klikken.
+
+```js 
+
+const prevButton = document.getElementById('prevButton');
+const nextButton = document.getElementById('nextButton');
+const section = document.querySelector('section');
+
+// Event listener for previous button
+prevButton.addEventListener('click', () => {
+   section.scrollBy({
+   left: -section.offsetWidth, // Scroll to previous item
+   behavior: 'smooth' // Smooth scrolling effect
+   });
+});
+
+// Event listener for next button
+nextButton.addEventListener('click', () => {
+   section.scrollBy({
+   left: section.offsetWidth, // Scroll to next item
+   behavior: 'smooth' // Smooth scrolling effect
+   });
+});
+```
+
+# testen

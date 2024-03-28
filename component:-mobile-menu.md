@@ -127,3 +127,4 @@ nav:target + main {
 
 # testen
 
+Ik heb de website getest op Chrome en Safari, deze werkt op alle 3 de lagen.

@@ -106,7 +106,14 @@ nav {
 nav:target {
    transform: translateX(0);
 }
+
+nav:target + main {
+   background: grey 80%;
+}
 ```
+
+<img width="533" alt="image" src="https://github.com/wingsvn/progressive-enhancement/assets/144009709/9aad6962-e523-43bb-925f-bfbf5300b275">
+
 
 
 

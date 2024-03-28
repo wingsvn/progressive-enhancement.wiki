@@ -3,6 +3,8 @@ basis functie: het weergeven van items/foto's of andere content.
 
 # laag 1: ontwerpen & html
 
+Ik heb een schets gemaakt van de carrousel en een breakdown gemaakt met de html elementen.
+
 <img width="588" alt="image" src="https://github.com/wingsvn/progressive-enhancement/assets/144009709/14ef1366-07e1-4211-80f4-0dd0c9df4487">
 
 ``` html
@@ -29,7 +31,7 @@ basis functie: het weergeven van items/foto's of andere content.
 
 # laag 2: basic css styling
 
-Ik heb een scroll-functie toegevoegd zodat er door de slides heen gescrolled kan worden door de gebruikers.
+Ik heb een scroll-functie toegevoegd zodat er horizontaal door de slides heen gescrolled kan worden door de gebruikers.
 
 ``` css
 section {
@@ -50,6 +52,8 @@ article {
 }
 ```
 
+```flex``` het artikel heeft een grote van 0 maar kan meegroeien tot 30em als daar ruimte voor is.
+
 <img width="577" alt="image" src="https://github.com/wingsvn/progressive-enhancement/assets/144009709/39fadc4f-0ec8-4b93-bc62-8f30d391f53c">
 
 
@@ -61,33 +65,46 @@ article {
       scroll-snap-type: x mandatory;
    }
 }
+
+article {
+scroll-snap-align: center; /* "snap" naar het midden van het artikel bij scrollen */
+}
 ```
 
 Als enhancement heb ik hier de ```scroll-snap-type``` toegevoegd voor een "betere" scroll-functie.
-Als 3e laag heb ik ook de buttons toegevoegd mbo van javascript als extra optie om door de carrousel heen te klikken.
+Als 3e laag heb ik ook de buttons toegevoegd mbv van javascript als extra optie om door de carrousel heen te klikken.
+
+stap 1: verwijzen naar/selecteer de elementen waarop de interactie zal plaatsvinden.
 
 ```js 
-
 const prevButton = document.getElementById('prevButton');
 const nextButton = document.getElementById('nextButton');
 const section = document.querySelector('section');
+```
 
-// Event listener for previous button
+stap 2: met ```addEventlistener``` de actie toevoegen aan de buttons.
+
+```js
 prevButton.addEventListener('click', () => {
    section.scrollBy({
-   left: -section.offsetWidth, // Scroll to previous item
-   behavior: 'smooth' // Smooth scrolling effect
+   left: -section.offsetWidth, // horizontaal scrollen naar het vorige item
+   behavior: 'smooth' // smooth scrolling effect
    });
 });
 
-// Event listener for next button
 nextButton.addEventListener('click', () => {
    section.scrollBy({
-   left: section.offsetWidth, // Scroll to next item
-   behavior: 'smooth' // Smooth scrolling effect
+   left: section.offsetWidth, // horizontaal scrollen naar het volgende item
+   behavior: 'smooth' // smooth scrolling effect
    });
 });
 ```
+
+```scrollBy``` functie om te scrollen door content.
+```left``` zorgt voor het scrollen door carrousel op de x-as (horizontaal).
+```-section``` negatieve waarde, dus naar het vorige item.
+```section``` positieve waarde, dus naar het volgende item
+
 
 <img width="763" alt="image" src="https://github.com/wingsvn/progressive-enhancement/assets/144009709/08ee753f-4762-45f0-8b81-3870e05110f5">
 

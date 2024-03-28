@@ -2,7 +2,7 @@
 
 # laag 1: ontwerpen & html
 
-![carrousel](https://github.com/wingsvn/progressive-enhancement/assets/144009709/4f466a69-7768-4fc3-93a1-11bb0ea88e7f)
+<img width="588" alt="image" src="https://github.com/wingsvn/progressive-enhancement/assets/144009709/14ef1366-07e1-4211-80f4-0dd0c9df4487">
 
 ``` html
 
@@ -84,5 +84,8 @@ nextButton.addEventListener('click', () => {
    });
 });
 ```
+
+<img width="763" alt="image" src="https://github.com/wingsvn/progressive-enhancement/assets/144009709/08ee753f-4762-45f0-8b81-3870e05110f5">
+
 
 # testen

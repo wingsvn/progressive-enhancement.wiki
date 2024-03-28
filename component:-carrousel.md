@@ -101,8 +101,11 @@ nextButton.addEventListener('click', () => {
 ```
 
 ```scrollBy``` functie om te scrollen door content.
+
 ```left``` zorgt voor het scrollen door carrousel op de x-as (horizontaal).
+
 ```-section``` negatieve waarde, dus naar het vorige item.
+
 ```section``` positieve waarde, dus naar het volgende item
 
 

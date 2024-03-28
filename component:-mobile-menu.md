@@ -95,7 +95,7 @@ nav ul li:focus, nav ul li a:focus {
 
 # laag 3: progressive enhancements + evt. javascript
 
-Met ```:target``` zorg ik voor het in- en uitklappen van het menu en voor een grijze filter waneer de nav "actief" is.
+Met ```:target``` zorg ik voor het in- en uitklappen van het menu en voor een grijze filter waneer de nav "actief" is. Dit is een progressive enhancements omdat niet alle browsers transform ondersteunen.
 
 ``` css
 nav {

@@ -2,7 +2,9 @@
 
 # laag 1: ontwerpen & html
 
-Ik heb in html een werkende website opgezet zonder styling met een link die naar het menu gaat.
+Ik heb in html een werkende website opgezet zonder styling met een link: "menu" die naar het menu gaat.
+
+<img width="946" alt="image" src="https://github.com/wingsvn/progressive-enhancement/assets/144009709/6ec6f557-cd9a-4d7b-8b68-a4e1e77f22bb">
 
 ```html
 
@@ -20,74 +22,82 @@ Ik heb in html een werkende website opgezet zonder styling met een link die naar
 
 
 # laag 2: basic css styling
+
+Vervolgens heb ik de layout van de navigatie aangepast.
+
 ``` css
 body {
-				margin: 0;
-				padding: 0;
-			}
+   margin: 0;
+   padding: 0;
+}
 
-			main a {
-				background-color: var(--blue);
-				color: var(--green);
-				text-decoration: none;
-				border-radius: 0.3rem;
-				padding: 0.3rem;
-			}
+main a {
+   background-color: var(--blue);
+   color: var(--green);
+   text-decoration: none;
+   border-radius: 0.3rem;
+   padding: 0.3rem;
+}
 
-			nav {
-				background-color: var(--green);
-				height: 100vh;
-				width: 75vw;
-				position: relative;
-			}
+nav {
+   background-color: var(--green);
+   height: 100vh;
+   width: 75vw;
+}
 
-			nav ul {
-				list-style: none;
-				/* margin-top: 2rem; */
-				margin: 0;
-				padding: 0;
-				padding-top: 5rem;
-			}
+nav ul {
+   list-style: none;
+   margin: 0;
+   padding: 0;
+   padding-top: 5rem;
+}
 
-			nav ul li {
-				cursor: pointer;
-				display: block; /* het vullen van de hele list item, zo is de hele list item klikbaar en niet alleen de <a>*/
-			}
+nav ul li {
+   cursor: pointer;
+   display: block; /* het vullen van de hele list item, zo is de hele list item klikbaar en niet alleen de <a>*/
+}
 
-			nav ul li a {
-				display: block; /* het vullen van de hele breedte van het <a> element */
-				text-decoration: none;
-				color: var(--blue);
-				font-weight: 700;
-				padding: 1rem;
-			}
+nav ul li a {
+   display: block; /* het vullen van de hele breedte van het <a> element */
+   text-decoration: none;
+   color: var(--blue);
+   font-weight: 700;
+   padding: 1rem;
+}
 
-			nav ul li:hover {
-				background-color: var(--blue);
-			}
+nav ul li:hover {
+   background-color: var(--blue);
+}
 
-			nav ul li a:hover {
-				color: var(--green);
-			}
+nav ul li a:hover {
+   color: var(--green);
+}
 
-			nav a.close {
-				position: absolute;
-				right: 2rem;
-				top: 2rem;
-			}
+nav a.close {
+   position: absolute;
+   right: 2rem;
+   top: 2rem;
+}
 
-			nav a.close:active {
-				border: 0.1rem solid black;
-				padding: 0.3rem;
-				border-radius: 1.5rem;
-			}
+nav a.close:active {
+   border: 0.1rem solid black;
+   padding: 0.3rem;
+   border-radius: 1.5rem;
+}
+
+nav ul li:focus, nav ul li a:focus {
+   color: var(--green);
+   background-color: var(--blue);
+}
 ```
+
 <img width="399" alt="image" src="https://github.com/wingsvn/progressive-enhancement/assets/144009709/028da0a4-1825-4d55-8f89-53be11616760">
 
-# laag 3: progressive enhancements
+# laag 3: progressive enhancements + evt. javascript
+
+Met ```:target``` zorg ik voor het in- en uitklappen van het menu en voor een grijze filter waneer de nav "actief" is.
 
 ``` css
-
 nav {
   background-color: var(--green);
   height: 100vh;
@@ -99,7 +109,6 @@ nav {
   inset: 0;
   right: 100%;
 }
-
 
 /* interactie in- en -uitklappen van menu */
 

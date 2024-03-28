@@ -5,6 +5,9 @@
 
 Ik heb een schets gemaakt van het component en onderzocht welke HTML elementen hierbij horen. Dit heb ik verwerkt in de breakdown van de schets.
 
+<img width="600" alt="image" src="https://github.com/wingsvn/progressive-enhancement/assets/144009709/1a97583e-772c-4396-b887-5ac43b5d1f70">
+
+
 ```html
 <details>
    <summary> question? </summary>
